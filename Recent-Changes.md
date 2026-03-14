@@ -10,7 +10,7 @@ Rolling log of changes to this repository over the last 14 days.
 
 | PR | Title | Description |
 |----|-------|-------------|
-| [#2](https://github.com/rajbhardwaj0825/LCP_Report_Medical_Doc_sync/pull/2) | Update lcp_sync.py | Updated page count warning, email contents, and requirements |
+| [#2](https://github.com/rajbhardwaj0825/LCP_Report_Medical_Doc_sync/pull/2) | Update lcp_sync.py | Added Snowflake as a fallback for patient name lookup when Redshift returns no match, with source badges in HTML summaries. Introduced per-file deduplication by S3 key and size to prevent redundant uploads, added "Uploaded By" metadata tracking, and raised the page limit to 1000. |
 
 ### Key Commits
 
