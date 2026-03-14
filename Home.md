@@ -18,3 +18,4 @@ This repository contains the automation system responsible for syncing medical r
 - [Deployment](Deployment)
 - [Runbooks](Runbooks)
 - [Recent Changes](Recent-Changes)
+- [Progress Tracker](Progress-Tracker)
